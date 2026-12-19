@@ -1,1 +1,38 @@
-
+# Python environment and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+# Vivado workspace/generated products
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.hw/
+*.jou
+*.str
+*.wdb
+*.wcfg
+*.dcp
+*.bit
+*.pb
+*.rpx
+# Temporary Vivado logs (preserve the archived simulation log)
+*.log
+!Results/Vivado_Reports/simulate.log
+# Local recording and derived sample arrays: regenerate, do not recommit
+/Python_Project/01_Data/Raw/
+/Python_Project/01_Data/Processed/
+/Python_Project/03_Verilog/Test_Vectors/M05_Input_Seismic.mem
+/Python_Project/03_Verilog/Test_Vectors/M05_Expected_Output.mem
+M08_Verilog_Output.txt
+# Generated analysis output; preserve original evidence under Results/
+/Python_Project/06_Analysis/Figures/
+# Local operating-system files and licenses
+.DS_Store
+Thumbs.db
+*.lic
