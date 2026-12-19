@@ -1,0 +1,10 @@
+MISSION 05 - FIXED-POINT TEST VECTORS
+Input samples: 36000
+FIR taps: 31
+Input bits: 16
+Coefficient bits: 16
+Fractional bits: 15
+Accumulator bits: 40
+Max accumulator magnitude: 409551891
+Fixed-point vs floating RMSE: 0.593644
+Maximum output difference: 1.595833

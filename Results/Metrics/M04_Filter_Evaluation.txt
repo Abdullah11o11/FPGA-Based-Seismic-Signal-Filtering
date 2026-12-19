@@ -1,0 +1,9 @@
+FIR Filter Performance Evaluation
+Reference: Original recorded seismic signal
+Sampling frequency: 200.0 Hz
+Samples evaluated: 35970
+Input SNR: 9.9335 dB
+Output SNR: 18.6756 dB
+SNR change: 8.7422 dB
+RMSE before: 291.0893
+RMSE after: 106.3941

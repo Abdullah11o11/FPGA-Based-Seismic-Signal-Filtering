@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+===================================
+MISSION 08: FULL VERILOG FIR TEST
+===================================
+===================================
+TEST PASSED!
+Samples verified: 36000
+Mismatches: 0
+===================================
+Verilog output file saved successfully!
+Output samples exported: 36000
+$finish called at time : 360030 ns : File "E:/Vivado_Projects/M06_Seismic_FIR/M06_Seismic_FIR.srcs/sim_1/new/M06_seismic_fir_tb.v" Line 156

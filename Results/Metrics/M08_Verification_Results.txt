@@ -1,0 +1,10 @@
+MISSION 08 - VERILOG OUTPUT VERIFICATION
+Verilog samples: 36000
+Integer mismatches: 0
+Maximum integer difference: 0
+Samples evaluated: 35970
+Input SNR: 9.9335 dB
+Output SNR: 18.6760 dB
+SNR improvement: 8.7425 dB
+RMSE before: 291.0893
+RMSE after: 106.3899
